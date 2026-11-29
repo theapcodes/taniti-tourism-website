@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | Tanitian Visitor Guide</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="brand" href="food.html">TANITIAN</a><span class="tagline">Island information | Visitor guide</span></header>
+<nav aria-label="Main navigation"><a href="food.html" >Food</a>
+<a href="amenities.html" >Amenities</a>
+<a href="transportation.html" >Transportation</a>
+<a href="lodging.html" >Lodging & Hotels</a>
+<a href="entertainment.html" >Entertainment</a>
+<a href="faq.html" >FAQ</a>
+<a href="contact.html" aria-current=page>Contact</a></nav>
+<main><h1>Contact</h1><p class="subtitle">Get in touch</p><section class="hero" aria-label="Taniti island banner"><strong>Discover Taniti</strong></section><section class="cards"><article class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=75" alt="Visitor information" loading="lazy"><div class="card-content"><h2>Visitor information</h2><p>Use the form to send a question about planning a visit to Taniti.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=75" alt="Helpful links" loading="lazy"><div class="card-content"><h2>Helpful links</h2><p>Explore food, lodging, transportation, entertainment, and frequently asked questions using the navigation above.</p></div></article>
+</section><div class="notice">This demonstration form shows the contact interaction for the prototype; it does not send messages to a live tourism office.</div>
+<form id="contact-form"><label for="name">Name</label><input id="name" required><label for="email">Email address</label><input id="email" type="email" required><label for="subject">Subject</label><input id="subject" required><label for="message">Message</label><textarea id="message" required></textarea><p><button type="submit">Submit message</button></p><p id="form-status" aria-live="polite"></p></form>
+<script>document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-status').textContent='Thank you. Your message has been recorded for this prototype demonstration.';this.reset();});</script></main>
+<footer>TANITIAN • VISITOR INFORMATION • <a href="contact.html" style="color:white">CONTACT</a></footer></body></html>
